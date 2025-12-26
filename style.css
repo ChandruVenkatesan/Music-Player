@@ -1,0 +1,118 @@
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: rgb(34, 1, 80);
+    margin: 0;
+    padding: 0;
+}
+.main{
+    display: flex;
+}
+.title{
+    display: flex;  
+    justify-content: center;
+    align-items: center;
+    width:1200px;
+    height: 100vh;
+}
+.content{
+    display: flex;
+    color: rgb(106, 67, 184);
+    font-size: 40px;
+    font-weight: bold;
+    flex-direction: column;
+}
+.content2{
+    display: inline-block;
+    color: rgb(106, 67, 184);
+    background: rgb(60, 5, 111);
+    flex-direction: column;
+    width: 500px;
+    height: 700px;
+    border-radius: 30px;
+}
+.sty{
+    margin-top: 5px;
+    margin-left: 20px;
+    font-size: 30px;
+    color: rgb(134, 134, 134);
+    display: inline-block;
+}
+.sty1{
+    margin-top: 5px;
+    margin-left: 20px;
+    margin-left: 200px;
+    font-size: 30px;
+    color: rgb(134, 134, 134);
+    display: inline-block;
+}
+.player{
+  width: 400px;
+  background: #1c1c2e;
+  border-radius: 20px;
+  padding: 20px;
+  color: #fff;
+}
+
+.cover img{
+  width: 100%;
+  border-radius: 15px;
+}
+
+.info{
+  text-align: center;
+  margin: 15px 0;
+}
+
+.info h2{
+  font-size: 18px;
+}
+
+.info p{
+  font-size: 14px;
+  color: #aaa;
+}
+
+.progress{
+  height: 6px;
+  background: #333;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.progress span{
+  display: block;
+  height: 100%;
+  width: 40%;
+  background: #6a5cff;
+}
+
+.controls{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.controls button{
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.controls button:hover{
+  transform: scale(1.2);
+}
+
+.play{
+  background: #6a5cff;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
